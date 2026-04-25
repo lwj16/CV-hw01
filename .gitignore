@@ -1,0 +1,8 @@
+checkpoints/
+fashion-mnist/
+generate_error_analysis.py
+visualize_first_layer.py
+training_history.json
+val_loss_check_history.json
+.conda/
+data/
